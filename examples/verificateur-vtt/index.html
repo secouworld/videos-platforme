@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vérificateur WebVTT local et gratuit. Le texte des sous-titres n'est pas envoyé.">
+  <title>Vérificateur WebVTT — atelier vidéo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="validator.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au vérificateur</a>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Atelier vidéo, accueil">ATELIER<span>VIDÉO</span></a>
+    <span class="offline">HORS LIGNE · LOCAL</span>
+  </header>
+  <main id="main">
+    <section class="intro">
+      <p class="eyebrow">SOUS-TITRES WEBVTT · CONTRÔLE DE BASE</p>
+      <h1>Un texte lisible.<br><span>Un minutage à vérifier.</span></h1>
+      <p>Collez votre brouillon pour repérer quelques erreurs structurelles. Votre texte reste dans cet onglet : aucun média ni contenu n’est téléversé.</p>
+    </section>
+    <section class="workspace" aria-labelledby="titre-outil">
+      <div class="section-head">
+        <div><p class="eyebrow">VOTRE BROUILLON</p><h2 id="titre-outil">Source WebVTT</h2></div>
+        <button id="load-example" class="button button-quiet" type="button">Charger l’exemple</button>
+      </div>
+      <label class="visually-hidden" for="vtt-source">Texte WebVTT à vérifier</label>
+      <textarea id="vtt-source" rows="16" spellcheck="false" aria-describedby="privacy-hint"></textarea>
+      <div class="editor-footer">
+        <p id="privacy-hint">Contrôle dans le navigateur · aucune requête réseau</p>
+        <button id="validate" class="button button-primary" type="button">Vérifier le brouillon</button>
+      </div>
+      <section id="results" class="results" aria-labelledby="titre-resultats" aria-live="polite" hidden>
+        <div class="section-head result-head">
+          <div><p class="eyebrow">RAPPORT DE CONTRÔLE</p><h2 id="titre-resultats">Résultats</h2></div>
+          <span id="cue-count" class="count"></span>
+        </div>
+        <p id="summary" class="summary"></p>
+        <ul id="issues" class="issues"></ul>
+      </section>
+    </section>
+    <aside class="notice">
+      <strong>Vérification partielle — relisez et testez le fichier final</strong>
+      <p>Un contrôle syntaxique ne garantit ni l’exactitude des sous-titres, ni leur accessibilité, ni leur synchronisation dans un lecteur réel. Les avertissements de chevauchement peuvent être intentionnels. Aucun média n’est inclus.</p>
+      <a href="../../docs/CONTROLE-WEBVTT.md">Guide WebVTT, accessibilité et limites</a>
+    </aside>
+  </main>
+  <footer>Outil pédagogique local · Aucun fichier média fourni · <a href="../../README.md">Documentation</a></footer>
+</body>
+</html>

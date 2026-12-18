@@ -1,12 +1,12 @@
 # Nouvelles catégories — Vidéos
 
-Projets logiciels autour de la création et de la gestion vidéo.
+Projets et ressources pour préparer et vérifier des publications vidéo.
 
 **Catégorie :** Logiciel  
 **Couverture :** Montage, diffusion et plateformes vidéo
 
-## Pistes prévues
+## Outil disponible
 
-- Organisation de médias et flux de publication
+- `examples/verificateur-vtt/` : contrôles locaux de base sur les sous-titres WebVTT, sans téléversement de vidéo ni envoi de texte.
 
-Ce dépôt contient un squelette de démarrage. Les pistes ci-dessus ne sont pas des fonctionnalités implémentées.
+Le vérificateur n’implémente pas l’intégralité de WebVTT et ne garantit ni la qualité éditoriale, ni l’accessibilité, ni les droits de diffusion. Voir [`CONTROLE-WEBVTT.md`](CONTROLE-WEBVTT.md).
